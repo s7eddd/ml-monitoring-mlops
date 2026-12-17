@@ -1,0 +1,53 @@
+# Monitoring configuration for the bike demand model.
+# Every threshold the pipeline uses lives here, so it can be tuned without touching code.
+
+data:
+  path: data/bikeshare_2011.csv
+  target: bikers
+  numeric_features: [temp, atemp, hum, windspeed]
+  categorical_features: [hr, weekday, workingday, holiday, weathersit]
+  initial_training_months: [Jan, Feb, March]
+  month_order: [Jan, Feb, March, April, May, June, July, Aug, Sept, Oct, Nov, Dec]
+
+validation:
+  ranges:            # expected physical ranges (dataset values are normalised to 0..1)
+    temp: [0.0, 1.0]
+    atemp: [0.0, 1.0]
+    hum: [0.0, 1.0]
+    windspeed: [0.0, 1.0]
+    hr: [0, 23]
+    weekday: [0, 6]
+  max_missing_share: 0.02   # more than 2% missing in any column fails the batch
+  allowed_categories:
+    weathersit: [clear, cloudy/misty, light rain/snow, heavy rain/snow]
+
+drift:
+  psi_bins: 10
+  psi_warning: 0.10         # common industry rule of thumb
+  psi_alert: 0.25
+  ks_pvalue: 0.01
+  js_alert: 0.10
+  min_features_drifted: 2   # how many features must drift before it counts as data drift
+
+performance:
+  mae_degradation_alert: 0.25   # alert when MAE is 25% worse than at training time
+
+page_hinkley:               # streaming detector on absolute residuals
+  delta: 5.0
+  threshold: 2500.0
+  min_samples: 48
+
+retraining:
+  window_months: 3          # retrain on the most recent 3 months of labelled data
+  holdout_share: 0.25       # last 25% of the newest month is kept aside to compare models
+  min_improvement: 0.02     # challenger must be at least 2% better to be promoted
+
+model:
+  n_estimators: 400
+  learning_rate: 0.05
+  num_leaves: 31
+  random_state: 42
+
+alerts:
+  output: reports/alerts.json
+  webhook_url: ""           # optional Slack or Teams webhook; leave empty to only log locally
