@@ -1,0 +1,10 @@
+{
+  "initial_training_rows": 1884,
+  "initial_holdout_mae": 19.82,
+  "initial_holdout_r2": 0.821,
+  "fault_month": "Oct",
+  "total_alerts": 27,
+  "model_versions": 7,
+  "mean_mae_static": 71.27,
+  "mean_mae_monitored": 41.48
+}
