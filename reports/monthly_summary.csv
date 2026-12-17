@@ -1,0 +1,10 @@
+month,rows_scored,rows_quarantined,fault_injected,validation_issues,features_drifted,max_psi,mae_monitored,mae_static,r2_monitored,r2_static,degradation_vs_baseline,page_hinkley_alarm_hour,retrain_reason,challenger_holdout_mae,promoted,champion_version_after
+April,719,0,False,0,4,4.0177,48.67,48.67,0.623,0.623,1.456,544.0,performance degradation,62.0,True,2
+May,744,0,False,0,4,4.9625,58.71,79.65,0.692,0.41,-0.053,497.0,data drift plus concept drift alarm,31.64,True,3
+June,720,0,False,0,4,5.8964,34.78,88.76,0.895,0.361,0.099,,,,False,3
+July,744,0,False,0,5,7.4428,38.74,77.95,0.852,0.426,0.225,,,,False,3
+Aug,731,0,False,0,4,6.5397,39.67,83.84,0.825,0.382,0.254,641.0,performance degradation,33.14,True,4
+Sept,717,0,False,0,5,2.4641,34.64,82.47,0.87,0.387,0.045,591.0,data drift plus concept drift alarm,35.9,True,5
+Oct,571,172,True,2,3,5.4566,33.15,71.27,0.888,0.488,-0.076,,,,False,5
+Nov,719,0,False,0,4,7.3158,47.77,58.31,0.652,0.545,0.331,569.0,performance degradation,52.34,True,6
+Dec,741,0,False,0,3,4.3075,37.23,50.55,0.692,0.564,-0.289,566.0,data drift plus concept drift alarm,65.91,True,7
