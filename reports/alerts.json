@@ -1,0 +1,164 @@
+[
+  {
+    "month": "April",
+    "severity": "warning",
+    "type": "data_drift",
+    "message": "drift in temp, atemp, hum, windspeed"
+  },
+  {
+    "month": "April",
+    "severity": "critical",
+    "type": "performance",
+    "message": "MAE 48.7 is 146% worse than baseline 19.8"
+  },
+  {
+    "month": "April",
+    "severity": "warning",
+    "type": "concept_drift",
+    "message": "Page Hinkley alarm after 544 hours of the month"
+  },
+  {
+    "month": "April",
+    "severity": "info",
+    "type": "retraining",
+    "message": "challenger promoted to v2 (holdout MAE 62.0 vs 83.0)"
+  },
+  {
+    "month": "May",
+    "severity": "warning",
+    "type": "data_drift",
+    "message": "drift in temp, atemp, hum, windspeed"
+  },
+  {
+    "month": "May",
+    "severity": "warning",
+    "type": "concept_drift",
+    "message": "Page Hinkley alarm after 497 hours of the month"
+  },
+  {
+    "month": "May",
+    "severity": "info",
+    "type": "retraining",
+    "message": "challenger promoted to v3 (holdout MAE 31.6 vs 55.0)"
+  },
+  {
+    "month": "June",
+    "severity": "warning",
+    "type": "data_drift",
+    "message": "drift in temp, atemp, hum, windspeed"
+  },
+  {
+    "month": "July",
+    "severity": "warning",
+    "type": "data_drift",
+    "message": "drift in temp, atemp, hum, windspeed, weathersit"
+  },
+  {
+    "month": "Aug",
+    "severity": "warning",
+    "type": "data_drift",
+    "message": "drift in temp, atemp, hum, windspeed"
+  },
+  {
+    "month": "Aug",
+    "severity": "critical",
+    "type": "performance",
+    "message": "MAE 39.7 is 25% worse than baseline 31.6"
+  },
+  {
+    "month": "Aug",
+    "severity": "warning",
+    "type": "concept_drift",
+    "message": "Page Hinkley alarm after 641 hours of the month"
+  },
+  {
+    "month": "Aug",
+    "severity": "info",
+    "type": "retraining",
+    "message": "challenger promoted to v4 (holdout MAE 33.1 vs 49.3)"
+  },
+  {
+    "month": "Sept",
+    "severity": "warning",
+    "type": "data_drift",
+    "message": "drift in temp, atemp, hum, windspeed, weathersit"
+  },
+  {
+    "month": "Sept",
+    "severity": "warning",
+    "type": "concept_drift",
+    "message": "Page Hinkley alarm after 591 hours of the month"
+  },
+  {
+    "month": "Sept",
+    "severity": "info",
+    "type": "retraining",
+    "message": "challenger promoted to v5 (holdout MAE 35.9 vs 39.7)"
+  },
+  {
+    "month": "Oct",
+    "severity": "critical",
+    "type": "data_quality:missing_values",
+    "message": "hum 14.9% missing"
+  },
+  {
+    "month": "Oct",
+    "severity": "critical",
+    "type": "data_quality:out_of_range",
+    "message": "temp 74 rows outside [0.0, 1.0] (max seen 27.88)"
+  },
+  {
+    "month": "Oct",
+    "severity": "warning",
+    "type": "quarantine",
+    "message": "172 rows quarantined before scoring"
+  },
+  {
+    "month": "Oct",
+    "severity": "warning",
+    "type": "data_drift",
+    "message": "drift in temp, atemp, hum"
+  },
+  {
+    "month": "Nov",
+    "severity": "warning",
+    "type": "data_drift",
+    "message": "drift in temp, atemp, hum, windspeed"
+  },
+  {
+    "month": "Nov",
+    "severity": "critical",
+    "type": "performance",
+    "message": "MAE 47.8 is 33% worse than baseline 35.9"
+  },
+  {
+    "month": "Nov",
+    "severity": "warning",
+    "type": "concept_drift",
+    "message": "Page Hinkley alarm after 569 hours of the month"
+  },
+  {
+    "month": "Nov",
+    "severity": "info",
+    "type": "retraining",
+    "message": "challenger promoted to v6 (holdout MAE 52.3 vs 73.9)"
+  },
+  {
+    "month": "Dec",
+    "severity": "warning",
+    "type": "data_drift",
+    "message": "drift in temp, atemp, hum"
+  },
+  {
+    "month": "Dec",
+    "severity": "warning",
+    "type": "concept_drift",
+    "message": "Page Hinkley alarm after 566 hours of the month"
+  },
+  {
+    "month": "Dec",
+    "severity": "info",
+    "type": "retraining",
+    "message": "challenger promoted to v7 (holdout MAE 65.9 vs 69.2)"
+  }
+]
